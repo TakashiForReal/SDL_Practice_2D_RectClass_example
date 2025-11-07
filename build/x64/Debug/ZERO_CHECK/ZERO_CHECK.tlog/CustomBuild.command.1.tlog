@@ -1,0 +1,10 @@
+^C:\VSPRACTICE\CPP_PONG\BUILD\CMAKEFILES\24F843DE5426AFD8760E9C6722661BA3\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/vsPractice/cpp_pong -BC:/vsPractice/cpp_pong/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/vsPractice/cpp_pong/build/cpp_pong.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

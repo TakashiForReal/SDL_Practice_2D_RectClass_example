@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\vsPractice\cpp_pong\build\CMakeFiles\24f843de5426afd8760e9c6722661ba3\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{561EB01C-B8D7-31AF-A458-56BEFD8E7458}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

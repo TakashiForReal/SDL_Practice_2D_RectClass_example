@@ -1,0 +1,5 @@
+C:\vsPractice\cpp_pong\build\Debug\SDL3_image.dll
+C:\vsPractice\cpp_pong\build\Debug\SDL3.dll
+C:\vsPractice\cpp_pong\build\Debug\libpng16.dll
+C:\vsPractice\cpp_pong\build\Debug\zlib1.dll
+C:\vsPractice\cpp_pong\build\cpp_pong.dir\Debug\cpp_pong.vcxproj.Up2Date

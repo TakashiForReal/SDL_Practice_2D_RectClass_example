@@ -1,0 +1,3 @@
+C:/vsPractice/cpp_pong/build/CMakeFiles/cpp_pong.dir
+C:/vsPractice/cpp_pong/build/CMakeFiles/ALL_BUILD.dir
+C:/vsPractice/cpp_pong/build/CMakeFiles/ZERO_CHECK.dir

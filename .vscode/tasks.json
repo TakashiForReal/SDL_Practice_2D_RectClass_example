@@ -1,0 +1,33 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "build with g++",
+            "command": "C:/w64devkit/bin/g++.exe",
+            "args": [
+              "-std=c++23",
+              "-fdiagnostics-color=always",
+              "-g",
+              "${workspaceFolder}/src/main.cpp",
+              "-o",
+              "${workspaceFolder}/build/Debug/cpp_pong.exe",
+              "-LC:/SDL3/x86_64-w64-mingw32/lib",
+              "-IC:/SDL3/x86_64-w64-mingw32/include",
+              "-lSDL3",
+              "-IC:/glm/install/include"
+            ],
+            "options": {
+                "cwd": "C:/w64devkit/bin"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Build with g++ and SDL3/GLM"
+        }
+    ]
+}
